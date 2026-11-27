@@ -1,8 +1,17 @@
 <h1 align="center">Hello👋, I'm Mazurov Andrey</h1>
 <h3 align="center">Frontend Developer</h3>
 
-<p>I am a Frontend Engineer with 5+ years of experience, specializing in React and TypeScript. I have a strong background in building intuitive, high-performance web applications and additional experience with VueJS, React Native, and Three.js.</p>
-<p>I excel at creating responsive, scalable, and visually engaging interfaces while optimizing performance and user experience. Passionate about clean code, problem-solving, and staying ahead in modern web technologies, I’m eager to contribute to innovative and impactful projects.</p>
+<p>I am a Full-Stack Software Engineer with 5+ years of commercial experience, specializing in TypeScript, Node.js, NestJS, and React. I have a strong background in building scalable backend services, designing APIs, and developing high-performance web applications.
+
+My expertise includes microservices architecture, database design and optimization, event-driven systems, third-party integrations, and modern frontend development.
+
+**Tech stack:** TypeScript, Node.js, NestJS, React, Next.js, PostgreSQL, MongoDB, Redis, Kafka, Docker, and Kubernetes. I also have experience with Vue.js, React Native, and Three.js.
+
+I am passionate about clean architecture, performance optimization, and solving complex engineering challenges. I actively leverage AI-powered development tools to improve productivity and code quality.
+
+Always eager to explore new technologies, tackle challenging problems, and contribute to impactful products.
+
+Let's connect!</p>
 <h1></h1> 
 
 <!-- 
